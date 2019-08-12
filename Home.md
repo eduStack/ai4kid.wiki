@@ -1,7 +1,7 @@
 Welcome to the ai4kid wiki!
 <p><img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px"></p>
 <ul>
-<li><a href="http://codelab.club/">codelab.club</a><p>Codelab.Club是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表>达自己的想法</li>
+<li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法</li>
 <li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始
 董事会成员。2019年，AI4ALL将夏季课程扩展到11个大学网站，并推出了AI4ALL开放式学习课程。
 <li><a href="https://ai100.stanford.edu/">AI100</a><p>斯坦福大学邀请了来自多个机构的领先思想家，开始了100年的努力，研究和预测人工智能的影响将如何影响人们工作，生活和娱乐的各个方面。
