@@ -7,7 +7,7 @@ Welcome to the ai4kid wiki!
 <li><a href="https://ai100.stanford.edu/">AI100</a><p>斯坦福大学邀请了来自多个机构的领先思想家，开始了100年的努力，研究和预测人工智能的影响将如何影响人们工作，生活和娱乐的各个方面。
 <li><a href="http://ai4k12.org/">AI4K12</a><p>由AAAI和CSTA联合赞助的K-12 AI教育组织 。最终将产生（1）K-12人工智能教育的国家指南，（2）促进AI教学的在线策划资源目录，以及（3）资源社区和工具。
 <li><a href="http://cognimates.me/home/">http://cognimates.me/</a><p>MIT媒体实验室项目，用于构建游戏，编程机器人和培训AI模型的AI教育平台。
-<li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence<p>人工智能史。
+<li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence</a><p>人工智能史。
 <li><a href="https://github.com/microsoft/ai-edu/">微软人工智能教育与学习共建社区</a><p>微软亚洲研究院（Microsoft Research Asia，简称MSRA）人工智能教育团队创立的人工智能教育与学习共建社区.
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
 <li><a href="https://learn.adafruit.com/">Adafruit</a><p>Adafruit由麻省理工学院黑客和工程师Limor“Ladyada”Fried于2005年创立。 她的目标是创造最好的在线学习电子产品的地方，并为所有年龄和技能水平的制造商制作最好的产品。 Adafruit已经在纽约市中心拥有超过100名员工，拥有50,​​000多平方英尺的工厂。Adafruit扩大了产品范围，包括Limor在进入Adafruit商店之前亲自选择，测试和批准的工具，设备和电子产品。Adafruit是一家100％女性拥有的公司。
