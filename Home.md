@@ -3,6 +3,7 @@
 <p>如果您有相关资源的建议，欢迎发到<a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
+<li><a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
 <li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始
 董事会成员。2019年，AI4ALL将夏季课程扩展到11个大学网站，并推出了AI4ALL开放式学习课程。
 <li><a href="https://ai100.stanford.edu/">AI100</a><p>斯坦福大学邀请了来自多个机构的领先思想家，开始了100年的努力，研究和预测人工智能的影响将如何影响人们工作，生活和娱乐的各个方面。
