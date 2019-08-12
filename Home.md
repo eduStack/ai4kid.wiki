@@ -12,7 +12,7 @@ Welcome to the ai4kid wiki!
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
 <li><a href="https://learn.adafruit.com/">Adafruit</a><p>Adafruit由麻省理工学院黑客和工程师Limor“Ladyada”Fried于2005年创立。 她的目标是创造最好的在线学习电子产品的地方，并为所有年龄和技能水平的制造商制作最好的产品。 Adafruit已经在纽约市中心拥有超过100名员工，拥有50,​​000多平方英尺的工厂。Adafruit扩大了产品范围，包括Limor在进入Adafruit商店之前亲自选择，测试和批准的工具，设备和电子产品。Adafruit是一家100％女性拥有的公司。
 <li><a href="https://projects.raspberrypi.org/en/">https://projects.raspberrypi.org/en/</a><p>Raspberry Pi Foundation是一家总部位于英国的慈善机构，致力于将计算和数字制作的力量交付给全世界人民。我们这样做是为了让更多人能够利用计算和数字技术的力量进行工作，解决对他们而言至关重要的问题，并创造性地表达自己。
-<li><a href="http://playground.tensorflow.org/">http://playground.tensorflow.org</a>
+<li><a href="http://playground.tensorflow.org/">tensorflow playground</a><p>深度游乐场是神经网络的交互式可视化，使用d3.js用TypeScript编写。在浏览器中鼓捣出一个神经网络。
 <li><a href="https://www.readyai.org/quick-access/6-ai-applications/">https://www.readyai.org/quick-access/6-ai-applications/</a>
 <li><a href="https://developers.google.com/machine-learning/crash-course/">https://developers.google.com/machine-learning/crash-course/</a>
 </ul>
