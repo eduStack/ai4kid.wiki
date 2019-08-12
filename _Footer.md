@@ -1,0 +1,1 @@
+(copyright) ai4kid.org/edustack.org
