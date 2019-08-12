@@ -1,6 +1,8 @@
 <p><img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px"></p>
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
 <p>如果您有相关资源的建议，欢迎发到<a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
+<p>本项目由 eduStack.org 维护。</p>
+
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
 <li><a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
