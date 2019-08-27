@@ -1,7 +1,7 @@
 <p><img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px"></p>
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
 <p>如果您有相关资源的建议，欢迎发到<a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
-<p>本项目由 eduStack.org 维护。</p>
+<p>本项目由 <a href="http://www.edustack.org/">eduStack</a> 维护。</p>
 
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
