@@ -1,6 +1,6 @@
 <p><img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px"></p>
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
-<p>如果您有相关资源的建议，欢迎发到<a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
+<p>如果您有相关资源的建议，欢迎发到 <a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
 <p>本项目由 <a href="http://www.edustack.org/">eduStack</a> 维护。</p>
 
 <ul>
