@@ -19,6 +19,8 @@
 <li><a href="https://www.readyai.org/quick-access/6-ai-applications/">ReadAI 6-ai-applications</a><p>学校和组织在塑造AI学习环境的未来方面发挥着关键作用。您的组织可以做些什么来促进人工智能创新并使我们孩子的未来受益？在ReadyAI，我们提供诸如AI教室，AI俱乐部和AI实验室等机会，可以帮助您将AI带到您的学校/组织。
 <li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence</a><p>人工智能史。
 <li><a href="https://github.com/microsoft/ai-edu/">微软人工智能教育与学习共建社区</a><p>微软亚洲研究院（Microsoft Research Asia，简称MSRA）人工智能教育团队创立的人工智能教育与学习共建社区.
+<li><a href="https://software.intel.com/zh-cn/ai/">英特尔® AI Academy </a><p>通过英特尔® AI Academy 为软件开发人员、数据科学家和学生制作的免费课程学习人工智能理论并跟随动手练习。 这些课程涵盖人工智能论题，并探讨在个人计算机和服务器工作站中利用英特尔® 处理器的工具和优化的库。
+
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
 <li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
 
