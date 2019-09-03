@@ -15,6 +15,8 @@
 
 <li><a href="https://learn.adafruit.com/">Adafruit</a><p>Adafruit由麻省理工学院黑客和工程师Limor“Ladyada”Fried于2005年创立。 她的目标是创造最好的在线学习电子产品的地方，并为所有年龄和技能水平的制造商制作最好的产品。 Adafruit已经在纽约市中心拥有超过100名员工，拥有50,​​000多平方英尺的工厂。Adafruit扩大了产品范围，包括Limor在进入Adafruit商店之前亲自选择，测试和批准的工具，设备和电子产品。Adafruit是一家100％女性拥有的公司。
 <li><a href="https://projects.raspberrypi.org/en/">Raspberry Pi Projects</a><p>Raspberry Pi Foundation是一家总部位于英国的慈善机构，致力于将计算和数字制作的力量交付给全世界人民。我们这样做是为了让更多人能够利用计算和数字技术的力量进行工作，解决对他们而言至关重要的问题，并创造性地表达自己。
+<li><a href="https://sugarlabs.org/">sugarlabs</a><p>SugarLabs®是一家非营利性公司Software Freedom Conservancy的志愿者驱动的成员项目。最初是Sugar One Per Child项目的一部分，Sugar Labs协调世界各地志愿者，他们热衷于通过糖学习平台为儿童提供教育机会。SugarLabs®由捐赠支持，并正在寻求资金以加速发展。
+
 <li><a href="http://playground.tensorflow.org/">tensorflow playground</a><p>深度游乐场是神经网络的交互式可视化，使用d3.js用TypeScript编写。在浏览器中鼓捣出一个神经网络。
 <li><a href="https://www.readyai.org/quick-access/6-ai-applications/">ReadAI 6-ai-applications</a><p>学校和组织在塑造AI学习环境的未来方面发挥着关键作用。您的组织可以做些什么来促进人工智能创新并使我们孩子的未来受益？在ReadyAI，我们提供诸如AI教室，AI俱乐部和AI实验室等机会，可以帮助您将AI带到您的学校/组织。
 <li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence</a><p>人工智能史。
