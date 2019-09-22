@@ -22,7 +22,7 @@
 <li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence</a><p>人工智能史。
 <li><a href="https://github.com/microsoft/ai-edu/">微软人工智能教育与学习共建社区</a><p>微软亚洲研究院（Microsoft Research Asia，简称MSRA）人工智能教育团队创立的人工智能教育与学习共建社区.
 <li><a href="https://software.intel.com/zh-cn/ai/">英特尔® AI Academy </a><p>通过英特尔® AI Academy 为软件开发人员、数据科学家和学生制作的免费课程学习人工智能理论并跟随动手练习。 这些课程涵盖人工智能论题，并探讨在个人计算机和服务器工作站中利用英特尔® 处理器的工具和优化的库。
-
+<li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
 <li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
 
