@@ -5,6 +5,7 @@
 
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
+<li><a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>CodeLab整理的教育智能硬件列表</li>
 <li><a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
 <li><a href="https://code.org/">Code.org</a><p>Code.org® 是一个非营利组织。它致力于为学校, 妇女和少数族裔提供学习计算机科学的机会。 我们的愿景是：每所学校的每位学生都有机会学习计算机科学，就像学习生物、化学和代数。 我们提供最广泛使用的中小学计算机科学课程，并每年组织编程一小时活动。这已经吸引了全世界约10%的学生参加。
 <li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始
