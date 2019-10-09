@@ -26,6 +26,7 @@
 <li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
 <li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
+<li><a href="https://jay.kanakiya.in/blog/live-demos-of-artificial-intelligence">Live Demos Of AI</a><p>
 
 <li><a href="https://www.ottodiy.com/">OTTO</a><p>长话短说。这一切始于2014年，当时我们的创始人兼首席执行官兼设计师Camilo。他在中国第一个黑客空间的新车间玩DIY机器人，发现了他对机器人的热情，这是一个生活中的爱好，并且不得不为上海的一家跨国充气玩具制造商工作。那时候，DIY机器人仍然只能由专业人士使用，而且普通大众并不为人所熟知。但这很快就会改变。经过几个先前的创作，如成功的Kickstarter“Plobot”，Camilo仍然在寻找一个易于制作和更具情感的机器人，在2016年启发了另一个开源机器人，Camilo制作了一个更简单的3D打印机器人，找到了组件，组装和使用，一个人们非常喜欢并且不害怕尝试构建的双足机器人。奥托出生了！
 
