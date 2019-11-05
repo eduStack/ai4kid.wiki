@@ -34,7 +34,9 @@
 
 <li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
 
-</ul>
 
-------
-https://www.ai4youthcanada.com/
+
+<li><a href="https://www.ai4youthcanada.com//">ai4youthcanada</a><p>
+AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中生与加拿大人工智能领域的教授和有影响力的行业领导者建立联系，并促进AI相关的体验式学习机会。
+
+</ul>
