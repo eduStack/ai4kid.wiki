@@ -39,8 +39,7 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
 
-
-
+<li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Challenge Kit是一个完整的机器人构建套件，提供530多种部件，包括基于Raspberry Pi的大脑；五个强大的马达；超声波传感器；加速度计 陀螺仪传感器 保险杠开关 齿轮 车轴 和数百个结构件。随附的Revolution Robotics应用程序将为8 -13岁的孩子提供易于使用的拖放编程界面，以使用任何iOS或Android智能手机或平板电脑配置，编码和控制其机器人。更有经验的机器人制造商和程序员也可以享受通过Python编写更复杂的代码的快感。挑战工具包还符合玩具制造协会的14项优秀STEM / STEAM玩具资格，这是一项有价值的投资，可以激发孩子们对机器人技术的兴趣，提供有关STEM原理的全面培训。
 
 
 </ul>
