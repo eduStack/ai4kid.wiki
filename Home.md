@@ -41,4 +41,14 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
 
+
+<li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
+由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
+
+<li><a href="https://csfirst.withgoogle.com">Google CSFirst</a>
+免费的计算机科学课程，使编码易于学习和学习。CS First是众多针对计算机科学教育的Google举措之一。
+
+<li><a href="https://projects.raspberrypi.org/en/">Raspberrypi Projects</a>
+树莓派的Scratch项目
+
 </ul>
