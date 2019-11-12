@@ -51,4 +51,7 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 <li><a href="https://projects.raspberrypi.org/en/">Raspberrypi Projects</a>
 树莓派的Scratch项目
 
+<li><a href="https://www.curiositymachine.org/">Technovation Families</a>
+技术创新家庭（Technovation Families）是一项免费的动手人工智能教育竞赛，它将家庭，学校，社区和技术知识汇集在一起​​，为每个人提供学习，玩耍和创造AI的机会。每节课提供了不同的概念和活动，可导致创建最终项目，这项发明可以使用AI解决社区中的问题。通过这些课程，家庭可以学习利用和探索AI方面所需的基础技能，同时参加动手实践，从而实际参与构建AI代理。完成所有十节课程后，家庭应该对AI以及如何使用AI来解决自己社区中的棘手问题有一个全面的了解。
+
 </ul>
