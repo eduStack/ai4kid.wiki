@@ -2,7 +2,7 @@
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
 <p>如果您有相关资源的建议，欢迎发到 <a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
 <p>本项目由 <a href="http://www.edustack.org/">eduStack</a> 维护。</p>
-
+### 组织和社区
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
 <li><a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。</li>
@@ -10,12 +10,14 @@
 <li><a href="https://code.org/">Code.org</a><p>Code.org® 是一个非营利组织。它致力于为学校, 妇女和少数族裔提供学习计算机科学的机会。 我们的愿景是：每所学校的每位学生都有机会学习计算机科学，就像学习生物、化学和代数。 我们提供最广泛使用的中小学计算机科学课程，并每年组织编程一小时活动。这已经吸引了全世界约10%的学生参加。
 <li><a href="https://theclubhousenetwork.org/">ClubHouseNetwork</a><p>ClubHouseNetwork的使命是提供一个创新且安全的校外学习环境，让服务欠佳社区的年轻人与成年导师合作，探索自己的想法，发展新技能，并通过使用技术来建立对自己的信心。为了支持这一使命，The Clubhouse Network通过提供启动支持，专业发展，新技术创新，评估和评估，合作机会以及为青年，导师和社区提供在线社区的支持，为世界各地的社区俱乐部提供支持。员工。如今，The Clubhouse Network是一个全球社区，由19个国家/地区的100多个Clubhouses组成，每年为25,000名青年提供获得资源，技能和经验的途径，以帮助他们在事业上取得成功，为社区做出贡献并过上出色的生活。
 
+<li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始董事会成员。2019年，AI4ALL将夏季课程扩展到11个大学网站，并推出了AI4ALL开放式学习课程。
 
-<li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始
-董事会成员。2019年，AI4ALL将夏季课程扩展到11个大学网站，并推出了AI4ALL开放式学习课程。
 <li><a href="https://ai100.stanford.edu/">AI100</a><p>斯坦福大学邀请了来自多个机构的领先思想家，开始了100年的努力，研究和预测人工智能的影响将如何影响人们工作，生活和娱乐的各个方面。
+
 <li><a href="http://ai4k12.org/">AI4K12</a><p>由AAAI和CSTA联合赞助的K-12 AI教育组织 。最终将产生（1）K-12人工智能教育的国家指南，（2）促进AI教学的在线策划资源目录，以及（3）资源社区和工具。
+
 <li><a href="http://cognimates.me/home/">CogniMates</a><p>MIT媒体实验室项目，用于构建游戏，编程机器人和培训AI模型的AI教育平台。
+
 <li><a href="https://www.ai4youthcanada.com/">ai4youthcanada</a><p>
 AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中生与加拿大人工智能领域的教授和有影响力的行业领导者建立联系，并促进AI相关的体验式学习机会。
 
@@ -33,15 +35,16 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 <li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
 <li><a href="https://jay.kanakiya.in/blog/live-demos-of-artificial-intelligence">Live Demos Of AI</a><p>
 
-<li><a href="https://www.ottodiy.com/">OTTO</a><p>长话短说。这一切始于2014年，当时我们的创始人兼首席执行官兼设计师Camilo。他在中国第一个黑客空间的新车间玩DIY机器人，发现了他对机器人的热情，这是一个生活中的爱好，并且不得不为上海的一家跨国充气玩具制造商工作。那时候，DIY机器人仍然只能由专业人士使用，而且普通大众并不为人所熟知。但这很快就会改变。经过几个先前的创作，如成功的Kickstarter“Plobot”，Camilo仍然在寻找一个易于制作和更具情感的机器人，在2016年启发了另一个开源机器人，Camilo制作了一个更简单的3D打印机器人，找到了组件，组装和使用，一个人们非常喜欢并且不害怕尝试构建的双足机器人。奥托出生了！
-
-<li><a href="https://opensourcerover.jpl.nasa.gov/">NASA开源火星车</a><p>JPL开源漫游车是一个开源的，自己构建，缩小版本的JCL用于探索火星表面的6轮流动站设计。开源流动站的设计几乎全部来自消费者的现成（COTS）部件。该项目旨在为那些想要参与机械工程，软件，电子或机器人技术的人提供教学和学习体验。
-
-<li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
-
-<li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
 
 
+
+
+<li><a href="https://www.curiositymachine.org/">Technovation Families</a>
+技术创新家庭（Technovation Families）是一项免费的动手人工智能教育竞赛，它将家庭，学校，社区和技术知识汇集在一起​​，为每个人提供学习，玩耍和创造AI的机会。每节课提供了不同的概念和活动，可导致创建最终项目，这项发明可以使用AI解决社区中的问题。通过这些课程，家庭可以学习利用和探索AI方面所需的基础技能，同时参加动手实践，从而实际参与构建AI代理。完成所有十节课程后，家庭应该对AI以及如何使用AI来解决自己社区中的棘手问题有一个全面的了解。
+
+</ul>
+### 内容和课程
+<ul>
 <li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
 由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
 
@@ -50,8 +53,15 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://projects.raspberrypi.org/en/">Raspberrypi Projects</a>
 树莓派的Scratch项目
+</ul>
 
-<li><a href="https://www.curiositymachine.org/">Technovation Families</a>
-技术创新家庭（Technovation Families）是一项免费的动手人工智能教育竞赛，它将家庭，学校，社区和技术知识汇集在一起​​，为每个人提供学习，玩耍和创造AI的机会。每节课提供了不同的概念和活动，可导致创建最终项目，这项发明可以使用AI解决社区中的问题。通过这些课程，家庭可以学习利用和探索AI方面所需的基础技能，同时参加动手实践，从而实际参与构建AI代理。完成所有十节课程后，家庭应该对AI以及如何使用AI来解决自己社区中的棘手问题有一个全面的了解。
+### 开源硬件
+<ul>
+<li><a href="https://www.ottodiy.com/">OTTO</a><p>长话短说。这一切始于2014年，当时我们的创始人兼首席执行官兼设计师Camilo。他在中国第一个黑客空间的新车间玩DIY机器人，发现了他对机器人的热情，这是一个生活中的爱好，并且不得不为上海的一家跨国充气玩具制造商工作。那时候，DIY机器人仍然只能由专业人士使用，而且普通大众并不为人所熟知。但这很快就会改变。经过几个先前的创作，如成功的Kickstarter“Plobot”，Camilo仍然在寻找一个易于制作和更具情感的机器人，在2016年启发了另一个开源机器人，Camilo制作了一个更简单的3D打印机器人，找到了组件，组装和使用，一个人们非常喜欢并且不害怕尝试构建的双足机器人。奥托出生了！
 
+<li><a href="https://opensourcerover.jpl.nasa.gov/">NASA开源火星车</a><p>JPL开源漫游车是一个开源的，自己构建，缩小版本的JCL用于探索火星表面的6轮流动站设计。开源流动站的设计几乎全部来自消费者的现成（COTS）部件。该项目旨在为那些想要参与机械工程，软件，电子或机器人技术的人提供教学和学习体验。
+
+<li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
+
+<li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
 </ul>
