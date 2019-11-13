@@ -8,8 +8,11 @@
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
 <li><a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。</li>
+
 <li><a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
+
 <li><a href="https://code.org/">Code.org</a><p>Code.org® 是一个非营利组织。它致力于为学校, 妇女和少数族裔提供学习计算机科学的机会。 我们的愿景是：每所学校的每位学生都有机会学习计算机科学，就像学习生物、化学和代数。 我们提供最广泛使用的中小学计算机科学课程，并每年组织编程一小时活动。这已经吸引了全世界约10%的学生参加。
+
 <li><a href="https://theclubhousenetwork.org/">ClubHouseNetwork</a><p>ClubHouseNetwork的使命是提供一个创新且安全的校外学习环境，让服务欠佳社区的年轻人与成年导师合作，探索自己的想法，发展新技能，并通过使用技术来建立对自己的信心。为了支持这一使命，The Clubhouse Network通过提供启动支持，专业发展，新技术创新，评估和评估，合作机会以及为青年，导师和社区提供在线社区的支持，为世界各地的社区俱乐部提供支持。员工。如今，The Clubhouse Network是一个全球社区，由19个国家/地区的100多个Clubhouses组成，每年为25,000名青年提供获得资源，技能和经验的途径，以帮助他们在事业上取得成功，为社区做出贡献并过上出色的生活。
 
 <li><a href="http://ai-4-all.org/">AI4ALL</a><p>AI4ALL是一家总部设在美国的非营利组织，致力于提高人工智能教育，研究，开发和政策的多样性和包容性。Li Feifei，Russakovsky，Sommer和Govil成为创始董事会成员。2019年，AI4ALL将夏季课程扩展到11个大学网站，并推出了AI4ALL开放式学习课程。
@@ -24,22 +27,18 @@
 AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中生与加拿大人工智能领域的教授和有影响力的行业领导者建立联系，并促进AI相关的体验式学习机会。
 
 <li><a href="https://learn.adafruit.com/">Adafruit</a><p>Adafruit由麻省理工学院黑客和工程师Limor“Ladyada”Fried于2005年创立。 她的目标是创造最好的在线学习电子产品的地方，并为所有年龄和技能水平的制造商制作最好的产品。 Adafruit已经在纽约市中心拥有超过100名员工，拥有50,​​000多平方英尺的工厂。Adafruit扩大了产品范围，包括Limor在进入Adafruit商店之前亲自选择，测试和批准的工具，设备和电子产品。Adafruit是一家100％女性拥有的公司。
+
 <li><a href="https://projects.raspberrypi.org/en/">Raspberry Pi Projects</a><p>Raspberry Pi Foundation是一家总部位于英国的慈善机构，致力于将计算和数字制作的力量交付给全世界人民。我们这样做是为了让更多人能够利用计算和数字技术的力量进行工作，解决对他们而言至关重要的问题，并创造性地表达自己。
+
 <li><a href="https://sugarlabs.org/">SugarLabs</a><p>SugarLabs®是一家非营利性公司Software Freedom Conservancy的志愿者驱动的成员项目。最初是Sugar One Per Child项目的一部分，Sugar Labs协调世界各地志愿者，他们热衷于通过糖学习平台为儿童提供教育机会。SugarLabs®由捐赠支持，并正在寻求资金以加速发展。
 
-<li><a href="http://playground.tensorflow.org/">tensorflow playground</a><p>深度游乐场是神经网络的交互式可视化，使用d3.js用TypeScript编写。在浏览器中鼓捣出一个神经网络。
 <li><a href="https://www.readyai.org/quick-access/6-ai-applications/">ReadAI 6-ai-applications</a><p>学校和组织在塑造AI学习环境的未来方面发挥着关键作用。您的组织可以做些什么来促进人工智能创新并使我们孩子的未来受益？在ReadyAI，我们提供诸如AI教室，AI俱乐部和AI实验室等机会，可以帮助您将AI带到您的学校/组织。
+
 <li><a href="https://ahistoryofai.com/">A History of Artificial Intelligence</a><p>人工智能史。
+
 <li><a href="https://github.com/microsoft/ai-edu/">微软人工智能教育与学习共建社区</a><p>微软亚洲研究院（Microsoft Research Asia，简称MSRA）人工智能教育团队创立的人工智能教育与学习共建社区.
+
 <li><a href="https://software.intel.com/zh-cn/ai/">英特尔® AI Academy </a><p>通过英特尔® AI Academy 为软件开发人员、数据科学家和学生制作的免费课程学习人工智能理论并跟随动手练习。 这些课程涵盖人工智能论题，并探讨在个人计算机和服务器工作站中利用英特尔® 处理器的工具和优化的库。
-<li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
-<li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
-<li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
-<li><a href="https://jay.kanakiya.in/blog/live-demos-of-artificial-intelligence">Live Demos Of AI</a><p>
-
-
-
-
 
 <li><a href="https://www.curiositymachine.org/">Technovation Families</a>
 技术创新家庭（Technovation Families）是一项免费的动手人工智能教育竞赛，它将家庭，学校，社区和技术知识汇集在一起​​，为每个人提供学习，玩耍和创造AI的机会。每节课提供了不同的概念和活动，可导致创建最终项目，这项发明可以使用AI解决社区中的问题。通过这些课程，家庭可以学习利用和探索AI方面所需的基础技能，同时参加动手实践，从而实际参与构建AI代理。完成所有十节课程后，家庭应该对AI以及如何使用AI来解决自己社区中的棘手问题有一个全面的了解。
@@ -49,6 +48,17 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 ### 内容和课程
 
 <ul>
+
+<li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
+
+<li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
+
+<li><a href="https://vas3k.com/blog/machine_learning/">Machine Learning for Everyone</a><p>一篇我一直希望存在的帖子。对于那些一直想要了解机器学习的人的简单介绍。只有现实世界的问题，实用的解决方案，简单的语言，没有高层次的定理。
+
+<li><a href="https://jay.kanakiya.in/blog/live-demos-of-artificial-intelligence">Live Demos Of AI</a><p>
+
+<li><a href="http://playground.tensorflow.org/">tensorflow playground</a><p>深度游乐场是神经网络的交互式可视化，使用d3.js用TypeScript编写。在浏览器中鼓捣出一个神经网络。
+
 <li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
 由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
 
