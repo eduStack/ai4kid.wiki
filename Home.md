@@ -2,7 +2,9 @@
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
 <p>如果您有相关资源的建议，欢迎发到 <a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
 <p>本项目由 <a href="http://www.edustack.org/">eduStack</a> 维护。</p>
+
 ### 组织和社区
+
 <ul>
 <li><a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。</li>
 <li><a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。</li>
@@ -43,7 +45,9 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 技术创新家庭（Technovation Families）是一项免费的动手人工智能教育竞赛，它将家庭，学校，社区和技术知识汇集在一起​​，为每个人提供学习，玩耍和创造AI的机会。每节课提供了不同的概念和活动，可导致创建最终项目，这项发明可以使用AI解决社区中的问题。通过这些课程，家庭可以学习利用和探索AI方面所需的基础技能，同时参加动手实践，从而实际参与构建AI代理。完成所有十节课程后，家庭应该对AI以及如何使用AI来解决自己社区中的棘手问题有一个全面的了解。
 
 </ul>
+
 ### 内容和课程
+
 <ul>
 <li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
 由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
