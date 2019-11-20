@@ -70,6 +70,10 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://machinelearningforkids.co.uk/">Machinelearning For Kids</a>
 <p>孩子们的机器学习是一个有用的工具，可以向孩子们介绍如何训练ML系统，如何使用它们以及AI应用程序在现实世界中的某些含义。
+
+<li><a hre="https://www.oercommons.org/browse?batch_size=20&sort_by=title&view_mode=summary&f.general_subject=computer-science">OER computer-science</a>
+<p>“开放教育资源”（OERs）一词是在联合国教科文组织2002年关于开放式课件对发展中国家高等教育的影响的论坛上提出的，目的是描述2002年全球公开共享教育资源的新现象。随着OER的广泛使用，势头越来越大。随后，出现了一个由OER生产者组成的全球社区，各机构正在将这些资源纳入其教学策略。
+
 </ul>
 
 ### 开源硬件
