@@ -60,15 +60,16 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 <li><a href="http://playground.tensorflow.org/">tensorflow playground</a><p>深度游乐场是神经网络的交互式可视化，使用d3.js用TypeScript编写。在浏览器中鼓捣出一个神经网络。
 
 <li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
-由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
+<p>由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
 
 <li><a href="https://csfirst.withgoogle.com">Google CSFirst</a>
-免费的计算机科学课程，使编码易于学习和学习。CS First是众多针对计算机科学教育的Google举措之一。
+<p>免费的计算机科学课程，使编码易于学习和学习。CS First是众多针对计算机科学教育的Google举措之一。
 
 <li><a href="https://projects.raspberrypi.org/en/">Raspberrypi Projects</a>
-树莓派的Scratch项目
+<p>树莓派的Scratch项目
 
-<li><a href="https://machinelearningforkids.co.uk/">Machinelearning For Kids</a>孩子们的机器学习是一个有用的工具，可以向孩子们介绍如何训练ML系统，如何使用它们以及AI应用程序在现实世界中的某些含义。
+<li><a href="https://machinelearningforkids.co.uk/">Machinelearning For Kids</a>
+<p>孩子们的机器学习是一个有用的工具，可以向孩子们介绍如何训练ML系统，如何使用它们以及AI应用程序在现实世界中的某些含义。
 </ul>
 
 ### 开源硬件
