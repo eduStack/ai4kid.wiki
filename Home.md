@@ -67,6 +67,8 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://projects.raspberrypi.org/en/">Raspberrypi Projects</a>
 树莓派的Scratch项目
+
+<li><a href="https://machinelearningforkids.co.uk/">Machinelearning For Kids</a>孩子们的机器学习是一个有用的工具，可以向孩子们介绍如何训练ML系统，如何使用它们以及AI应用程序在现实世界中的某些含义。
 </ul>
 
 ### 开源硬件
