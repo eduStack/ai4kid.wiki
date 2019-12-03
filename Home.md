@@ -62,6 +62,8 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 <li><a href="http://scratched.gse.harvard.edu/guide/">Harvard Creative Computing Curriculum</a>
 <p>由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
 
+<li><a href="https://teachablemachine.withgoogle.com/">Teachable Machine</a><p>Teachable Machine是基于Web的工具，可让每个人快速，轻松地访问机器学习模型。
+
 <li><a href="https://csfirst.withgoogle.com">Google CSFirst</a>
 <p>免费的计算机科学课程，使编码易于学习和学习。CS First是众多针对计算机科学教育的Google举措之一。
 
