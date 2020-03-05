@@ -97,7 +97,14 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 <li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
 
 <li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
+
+<li>
+<a href="https://www.fieldkit.org/">fieldkit</a> 
+FieldKit是一个开放源代码的软件和硬件平台，允许个人和组织收集和共享基于现场的研究数据，并通过交互式可视化讲故事。
+
+FieldKit的设计易于部署和自定义，可以适应各种研究团队的需求，从生物学和生态学到海洋和环境科学，从博士后研究人员到小学生，不一而足。FieldKit提供了一个简单的平台，可以进行实时数据探险，以及创建和部署环境传感器网络或就地监视。
 </ul>
+
 
 https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了一个模版 如何将ML部署到实际应用中
 
