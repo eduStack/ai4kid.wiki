@@ -96,6 +96,8 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <li><a href="https://opensourcerover.jpl.nasa.gov/">NASA开源火星车</a><p>JPL开源漫游车是一个开源的，自己构建，缩小版本的JCL用于探索火星表面的6轮流动站设计。开源流动站的设计几乎全部来自消费者的现成（COTS）部件。该项目旨在为那些想要参与机械工程，软件，电子或机器人技术的人提供教学和学习体验。
 
+<li><a href="https://stanfordstudentrobotics.org/pupper">Stanford Pupper</a>是（相对）便宜的机器人，旨在帮助K-12和大学生参与激动人心的机器人研究。 
+
 <li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
 
 <li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
