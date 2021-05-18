@@ -117,3 +117,5 @@ OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算�
 https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了一个模版 如何将ML部署到实际应用中
 
 https://github.com/adafruit/rpi-vision 树莓派上的机器视觉
+
+https://pybricks.com/  Pybricks是适用于智能LEGO®集线器的Python。现在，您可以使您的LEGO Technic，LEGO City和LEGO MINDSTORMS的创作真正栩栩如生。
