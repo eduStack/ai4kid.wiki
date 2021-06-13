@@ -48,7 +48,7 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 </ul>
 
 ### 内容和课程
-
+ [https://tryengineering.org/zh/](IEEE tryengineering) 
 <ul>
 
 <Li> [https://tryengineering.org/zh/](IEEE tryengineering) IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。</li>
