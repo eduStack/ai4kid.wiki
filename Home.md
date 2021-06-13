@@ -3,6 +3,11 @@
 <p>如果您有相关资源的建议，欢迎发到 <a href="https://github.com/eduStack/ai4kid/issues">Issues</a>。</p>
 <p>本项目由 <a href="http://www.codelab.club/">CodeLab</a> 和 <a href="http://www.edustack.org/">eduStack</a> 共同维护。</p>
 
+### 概念
+<p><a href="https://en.wikipedia.org/wiki/Computational_thinking">计算思维</a>
+<p>编程思维
+<p>设计思维
+
 ### 组织和社区
 
 <ul>
@@ -52,7 +57,7 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 <ul>
 
-<li> [tryengineering](https://tryengineering.org/zh) IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。</li>
+<li> <a href="https://tryengineering.org/zh">tryengineering</a> IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。</li>
 <li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
 
 <li><a href="https://developers.google.com/machine-learning/">Google机器学习速成课程</a><p>Google 制作的节奏紧凑、内容实用的机器学习简介课程。
