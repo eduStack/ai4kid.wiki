@@ -55,6 +55,13 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 
 <ul>
+<li><a href="https://www.ucl.ac.uk/ioe/research/projects/ucl-scratchmaths">ucl-scratchmaths</a>
+ScratchMaths 是面向关键阶段 2 学生（5 年级和 6 年级）的两年制计算和数学课程。其目的是让学生通过学习编程来参与和探索重要的数学思想。我们正在使用免费的在线编程环境Scratch。
+
+ScratchMaths 课程由位于英国伦敦UCL 知识实验室的团队与小学教师共同设计和试用，目前已在英格兰 50 多所学校使用。 
+
+
+
 
 <li> <a href="https://tryengineering.org/zh">tryengineering</a> IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。</li>
 <li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
@@ -118,7 +125,6 @@ FieldKit的设计易于部署和自定义，可以适应各种研究团队的需
 OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算机，这是采样人体电活动所必需的工具。我们通用且价格合理的生物传感系统可用于采样脑电活动（EEG），肌肉活动（EMG），心率（ECG），身体运动等。我们的3D可打印EEG耳机可用于获得研究级的EEG录音。
 
 </ul>
-
 
 https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了一个模版 如何将ML部署到实际应用中
 
