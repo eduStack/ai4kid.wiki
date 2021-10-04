@@ -131,3 +131,5 @@ https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了�
 https://github.com/adafruit/rpi-vision 树莓派上的机器视觉
 
 https://pybricks.com/  Pybricks是适用于智能LEGO®集线器的Python。现在，您可以使您的LEGO Technic，LEGO City和LEGO MINDSTORMS的创作真正栩栩如生。
+
+https://ideas.classdojo.com/b/conundrums   ClassDojo与Astra Nova (SpaceX的学校）合作创造了14集学习课程，旨在培养解决问题和批判性思维的能力。
