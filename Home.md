@@ -1,4 +1,5 @@
-<p><img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px"></p>
+<img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px">
+
 <p>Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。</p>
 <p>本项目由 <a href="http://www.codelab.club/">CodeLab</a> 维护。</p>
 
@@ -51,7 +52,7 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 
 </ul>
 
-### 内容和课程
+### 课程
 
 
 <ul>
@@ -59,9 +60,6 @@ AI4Youth Canada是加拿大联邦注册的非营利组织，致力于使高中�
 ScratchMaths 是面向关键阶段 2 学生（5 年级和 6 年级）的两年制计算和数学课程。其目的是让学生通过学习编程来参与和探索重要的数学思想。我们正在使用免费的在线编程环境Scratch。
 
 ScratchMaths 课程由位于英国伦敦UCL 知识实验室的团队与小学教师共同设计和试用，目前已在英格兰 50 多所学校使用。 
-
-
-
 
 <li> <a href="https://tryengineering.org/zh">tryengineering</a> IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。</li>
 <li><a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
@@ -101,35 +99,46 @@ ScratchMaths 课程由位于英国伦敦UCL 知识实验室的团队与小学教
 
 <li><a href="https://medium.com/young-coder">Young Coder</a><p>Young Coder是一本有关编码，科学和技术的出版物，通常会有所不同。我们热爱古怪的科学，富有创意的编码，并且所有灵感源于分号的地方。
 
+https://ideas.classdojo.com/b/conundrums   ClassDojo与Astra Nova (SpaceX的学校）合作创造了14集学习课程，旨在培养解决问题和批判性思维的能力。
+
 </ul>
 
+
+### 技术和内容
+
+* https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了一个模版 如何将ML部署到实际应用中
+
+* https://github.com/adafruit/rpi-vision 树莓派上的机器视觉
+
+* https://pybricks.com/  Pybricks是适用于智能LEGO®集线器的Python。现在，您可以使您的LEGO Technic，LEGO City和LEGO MINDSTORMS的创作真正栩栩如生。
+
 ### 开源硬件
-<ul>
-<li><a href="https://www.ottodiy.com/">OTTO</a><p>长话短说。这一切始于2014年，当时我们的创始人兼首席执行官兼设计师Camilo。他在中国第一个黑客空间的新车间玩DIY机器人，发现了他对机器人的热情，这是一个生活中的爱好，并且不得不为上海的一家跨国充气玩具制造商工作。那时候，DIY机器人仍然只能由专业人士使用，而且普通大众并不为人所熟知。但这很快就会改变。经过几个先前的创作，如成功的Kickstarter“Plobot”，Camilo仍然在寻找一个易于制作和更具情感的机器人，在2016年启发了另一个开源机器人，Camilo制作了一个更简单的3D打印机器人，找到了组件，组装和使用，一个人们非常喜欢并且不害怕尝试构建的双足机器人。奥托出生了！
+* <a href="https://www.ottodiy.com/">OTTO</a><p>长话短说。这一切始于2014年，当时我们的创始人兼首席执行官兼设计师Camilo。他在中国第一个黑客空间的新车间玩DIY机器人，发现了他对机器人的热情，这是一个生活中的爱好，并且不得不为上海的一家跨国充气玩具制造商工作。那时候，DIY机器人仍然只能由专业人士使用，而且普通大众并不为人所熟知。但这很快就会改变。经过几个先前的创作，如成功的Kickstarter“Plobot”，Camilo仍然在寻找一个易于制作和更具情感的机器人，在2016年启发了另一个开源机器人，Camilo制作了一个更简单的3D打印机器人，找到了组件，组装和使用，一个人们非常喜欢并且不害怕尝试构建的双足机器人。奥托出生了！
 
-<li><a href="https://opensourcerover.jpl.nasa.gov/">NASA开源火星车</a><p>JPL开源漫游车是一个开源的，自己构建，缩小版本的JCL用于探索火星表面的6轮流动站设计。开源流动站的设计几乎全部来自消费者的现成（COTS）部件。该项目旨在为那些想要参与机械工程，软件，电子或机器人技术的人提供教学和学习体验。
+* <a href="https://opensourcerover.jpl.nasa.gov/">NASA开源火星车</a><p>JPL开源漫游车是一个开源的，自己构建，缩小版本的JCL用于探索火星表面的6轮流动站设计。开源流动站的设计几乎全部来自消费者的现成（COTS）部件。该项目旨在为那些想要参与机械工程，软件，电子或机器人技术的人提供教学和学习体验。
 
-<li><a href="https://stanfordstudentrobotics.org/pupper">Stanford Pupper</a>是（相对）便宜的机器人，旨在帮助K-12和大学生参与激动人心的机器人研究。 
+* <a href="https://stanfordstudentrobotics.org/pupper">Stanford Pupper</a>是（相对）便宜的机器人，旨在帮助K-12和大学生参与激动人心的机器人研究。 
 
-<li><a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
+* <a href="https://hackaday.io/project/158208-sawppy-the-rover/">Sawppy the Rover</a><p>Sawppy the Rover的灵感来自JPL的开源流浪者项目。Sawppy与其JPL灵感之间的大多数差异都是出于降低成本和复杂性的愿望。JPL的漫游车专为教育而设计，由学校团队组装，为结构化课程提供坚实的基础。Sawppy更适合像我这样的个人爱好者，他们乐于修补并愿意做出一些权衡以降低成本。
 
-<li><a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
+* <a href="https://revolutionrobotics.org/">Revolution Robotics</a><p>Revolution Robotics Foundation成立于2018年，是一家真正的非营利组织，致力于使儿童机器人程序的价格可负担，可访问，具有教育意义，公平和有趣。 联合创始人Jared Schrieber和Jason Morrella共同创建了一个愿景，即创造一个世界，让更多的孩子参与机器人技术，而不是其他任何运动。这种愿景源于以下事实：尽管现有的机器人程序在推进STEM教育方面显示出了巨大的希望，但由于现今专有平台内置的成本，复杂性和不公平性，阻碍了它们的采用。 通过一种革命性的开源平台方法，基金会致力于使每个孩子尽早接触科学，技术，工程和数学（STEM）未来职业的令人兴奋的潜力。
 
-<li>
-<a href="https://www.fieldkit.org/">fieldkit</a> 
+* <a href="https://www.fieldkit.org/">fieldkit</a> 
 FieldKit是一个开放源代码的软件和硬件平台，允许个人和组织收集和共享基于现场的研究数据，并通过交互式可视化讲故事。
 FieldKit的设计易于部署和自定义，可以适应各种研究团队的需求，从生物学和生态学到海洋和环境科学，从博士后研究人员到小学生，不一而足。FieldKit提供了一个简单的平台，可以进行实时数据探险，以及创建和部署环境传感器网络或就地监视。
 
-<li>
-<a href="https://openbci.com/">OpenBCI</a> 
+* <a href="https://openbci.com/">OpenBCI</a> 
 OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算机，这是采样人体电活动所必需的工具。我们通用且价格合理的生物传感系统可用于采样脑电活动（EEG），肌肉活动（EMG），心率（ECG），身体运动等。我们的3D可打印EEG耳机可用于获得研究级的EEG录音。
 
-</ul>
 
-https://github.com/xadrianzetx/fullstack.ai 这个项目很有意思 给出了一个模版 如何将ML部署到实际应用中
 
-https://github.com/adafruit/rpi-vision 树莓派上的机器视觉
+### 智能玩具
+* 索尼 toio™创意机器人 https://www.sonystyle.com.cn/products/intelligent/toio.html
+* 编程玩具车Sphero Indi，时代周刊评委2021年度「100个发明」。 https://sphero.com/pages/sphero-indi
+* Intelino 英荔诺智能小火车 https://www.intelino.cn/
 
-https://pybricks.com/  Pybricks是适用于智能LEGO®集线器的Python。现在，您可以使您的LEGO Technic，LEGO City和LEGO MINDSTORMS的创作真正栩栩如生。
 
-https://ideas.classdojo.com/b/conundrums   ClassDojo与Astra Nova (SpaceX的学校）合作创造了14集学习课程，旨在培养解决问题和批判性思维的能力。
+
+
+
+
