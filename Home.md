@@ -131,6 +131,7 @@ OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算�
 
 
 ### 智能玩具
+* 树莓派电脑 https://www.raspberrypi.com/
 * 索尼 toio™创意机器人 https://www.sonystyle.com.cn/products/intelligent/toio.html
 * 编程玩具车Sphero Indi，时代周刊评委2021年度「100个发明」。 https://sphero.com/pages/sphero-indi
 * Intelino 英荔诺智能小火车 https://www.intelino.cn/
