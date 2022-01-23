@@ -142,6 +142,9 @@ OpenBCI代表开源脑机接口（BCI）。我们为任何人提供一台计算�
 
 
 
+https://www.amazingeducationalresources.com/
+
+
 
 
 
