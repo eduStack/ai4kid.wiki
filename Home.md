@@ -18,6 +18,8 @@ Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方�
 
 * <a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。
 
+*  [CSTA K12标准](https://www.csteachers.org/page/standards) 
+
 * <a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
 
 * <a href="https://aieducation.mit.edu/">aieducation.mit.edu</a><p>媒体实验室副教授辛西娅· 布雷阿谢尔（ Cynthia Breazeal）领导的团队启动了aieducation.mit.edu，以共享各种在线活动，供K-12学生学习人工智能，重点是如何设计和使用人工智能。负责任地。该网站上提供的学习资源可以帮助满足全球数百万儿童，父母和教育工作者的需求，这些儿童因Covid-19导致学校停课而留在家中，并正在寻找支持基于项目的免费教育活动在令人兴奋和创新的领域中进行STEM学习。 
@@ -94,6 +96,8 @@ ScratchMaths 课程由位于英国伦敦UCL 知识实验室的团队与小学教
 * <a href="https://medium.com/young-coder">Young Coder</a><p>Young Coder是一本有关编码，科学和技术的出版物，通常会有所不同。我们热爱古怪的科学，富有创意的编码，并且所有灵感源于分号的地方。
 
 * https://ideas.classdojo.com/b/conundrums   ClassDojo与Astra Nova (SpaceX的学校）合作创造了14集学习课程，旨在培养解决问题和批判性思维的能力。
+
+* [CodeCombat](https://codecombat.com/) 编程是一种魔法。这是一种从想象中创造万物的能力。我们开始了 CodeCombat 这个项目，是为了让学习者通过编写代码感受到他们指尖上的魔力。
 
 ### 技术和内容
 * <a href="https://teachablemachine.withgoogle.com/">Teachable Machine</a><p>Teachable Machine是基于Web的工具，可让每个人快速，轻松地访问机器学习模型。
