@@ -1,6 +1,6 @@
 <img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px">
 
-Welcome to the ai4kid wiki!本项目整理少儿人工智能和少儿编程资源，方便教育者使用。
+Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。
 
 本项目由 <a href="http://www.codelab.club/">CodeLab</a> 维护。
 
@@ -18,7 +18,7 @@ Welcome to the ai4kid wiki!本项目整理少儿人工智能和少儿编程资�
 
 * <a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。
 
-*  [CSTA K12标准](https://www.csteachers.org/page/standards) 
+*  [CSTA K12标准](https://www.csteachers.org/page/standards) https://k12cs.org/
 
 * <a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
 
