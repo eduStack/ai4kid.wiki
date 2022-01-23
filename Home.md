@@ -1,6 +1,6 @@
 <img src="https://github.com/eduStack/ai4kid/blob/master/ai4kid-logo.png" width="200px">
 
-Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方便教育者使用。
+Welcome to the ai4kid wiki!本项目整理少儿人工智能和少儿编程资源，方便教育者使用。
 
 本项目由 <a href="http://www.codelab.club/">CodeLab</a> 维护。
 
