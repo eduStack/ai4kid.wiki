@@ -64,6 +64,8 @@ ScratchMaths 是面向关键阶段 2 学生（5 年级和 6 年级）的两年�
 
 ScratchMaths 课程由位于英国伦敦UCL 知识实验室的团队与小学教师共同设计和试用，目前已在英格兰 50 多所学校使用。 
 
+* <a href="https://www.microsoft.com/zh-cn/makecode">Microsoft MakeCode</a> Microsoft MakeCode 为不同水平的学习者提供有趣的项目、即时结果、块编辑器和文本编辑器，让所有学生了解计算机科学的实际应用。
+
 * <a href="https://tryengineering.org/zh">tryengineering</a> IEEE 的 TryEngineering.org 帮助教育工作者培养下一代技术创新者。该网站为教育工作者和学生提供旨在吸引和启发的资源、课程计划和活动。
 
 * <a href="https://www.coursera.org/learn/ai-for-everyone">AI For Everyone</a><p>AI For Everyone由AI全球领导者，Coursera的联合创始人Andrew Ng博士教授。非技术课程“人人享有AI”将帮助您了解AI技术并发现将AI应用到您自己组织中的问题的机会。您将看到当今AI可以做和不能做的事的例子。最后，您将了解AI如何影响社会以及如何驾驭这一技术变化。
