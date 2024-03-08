@@ -16,11 +16,14 @@ Welcome to the ai4kid wiki!本项目整理少儿人工智能编程资源，方�
 
 * <a href="http://codelab.club/">Codelab.Club</a><p>Codelab.Club是一家总部设在中国广州的非营利组织，也是一个少儿编程教育社区，致力于传递编程的乐趣，鼓励孩子成为数字时代的创作者；帮助孩子理解和参与日益数字化的世界，使用编程表达自己的想法。
 
+* <a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
+
+* <a href="https://microblocks.fun/">MicroBlocks</a> 是一种受 Scratch 启发的用于物理计算的块编程语言。它运行在 micro:bit、Calliope mini、AdaFruit Circuit Playground Express 等微控制器上。
+
 * <a href="https://github.com/Scratch3Lab/CodeLab_Kits">CodeLab_Kits</a><p>搜罗整理全球有趣的开源硬件与开放编程套件(教育相关), 秉承Awesome lists精神。
 
 *  [CSTA K12标准](https://www.csteachers.org/page/standards) https://k12cs.org/
 
-* <a href="https://scratch.mit.edu/">Scratch</a><p>使用Scratch，您可以编写自己的交互式故事，游戏和动画 - 并与在线社区中的其他人分享您的作品。Scratch帮助年轻人学会创造性地思考，系统地推理和协同工作 - 这是21世纪生活的基本技能。Scratch是麻省理工学院媒体实验室终身幼儿园小组的一个项目。它是免费提供的。
 
 * <a href="https://aieducation.mit.edu/">aieducation.mit.edu</a><p>媒体实验室副教授辛西娅· 布雷阿谢尔（ Cynthia Breazeal）领导的团队启动了aieducation.mit.edu，以共享各种在线活动，供K-12学生学习人工智能，重点是如何设计和使用人工智能。负责任地。该网站上提供的学习资源可以帮助满足全球数百万儿童，父母和教育工作者的需求，这些儿童因Covid-19导致学校停课而留在家中，并正在寻找支持基于项目的免费教育活动在令人兴奋和创新的领域中进行STEM学习。 
 
